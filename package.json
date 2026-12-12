@@ -27,6 +27,10 @@
     "testing"
   ],
   "author": "Webship.co",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
