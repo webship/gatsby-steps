@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/gatsby-steps",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "description": "webship-js step pack for Gatsby sites: production build, hydration, client-side routing, route announcer, prefetching, scroll restoration, optimized images, page-data, the 404 page, the Head API and the web app manifest.",
   "main": "tests/step-definitions/gatsby.steps.js",
   "files": [
@@ -27,6 +27,10 @@
     "testing"
   ],
   "author": "Webship.co",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
