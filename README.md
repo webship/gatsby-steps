@@ -2,6 +2,10 @@
 
 # gatsby-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/gatsby-steps) · [GitHub](https://github.com/webship/gatsby-steps) · [Issues](https://github.com/webship/gatsby-steps/issues) · [Releases](https://github.com/webship/gatsby-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/gatsby-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 A [webship-js](https://webship.co/docs/webship-js/2.0.x) step pack for
 [Gatsby](https://www.gatsbyjs.com/) sites. It tests what Gatsby itself does:
 the production build, hydration, client-side routing, the route announcer,
@@ -168,6 +172,12 @@ open, so the page never goes network-idle and webship-js waits for tens of
 seconds on every navigation. It also has no build hash and a different 404
 page; the step "the site should be a production build" tells you at once when
 the wrong server is behind `LAUNCH_URL`.
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-gatsby`](https://webship.co/docs/webship-workspace/1.0.x/plugins/gatsby) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-gatsby#install).
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
